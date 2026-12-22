@@ -1,0 +1,8 @@
+{
+  "name": "botti-the-wolf",
+  "version": "1.0.0",
+  "main": "botti-the-wolf.js",
+  "scripts": {
+    "start": "node botti-the-wolf.js"
+  }
+}
