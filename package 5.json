@@ -1,0 +1,12 @@
+{
+  "name": "botti-the-wolf",
+  "version": "2.0.0",
+  "description": "INANNA Mother Recirculating Engine & Live 4-Wallet Watch",
+  "main": "botti-the-wolf.js",
+  "scripts": {
+    "start": "node botti-the-wolf.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  }
+}
